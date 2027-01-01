@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-obsidian: #0B0B0C;
+  --color-charcoal: #141416;
+  --color-graphite: #1C1C20;
+  --color-ivory: #F8F7F4;
+  --color-silver: #C7C4BC;
+  --color-muted: #9A968E;
+  --color-gold: #D4AF5A;
+  --color-gold-hover: #E1BE6E;
+  --color-gold-deep: #B58F3E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-obsidian);
+    color: var(--color-ivory);
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  /* Optical compensation for dark mode legibility */
+  body {
+    letter-spacing: 0.01em;
+    line-height: 1.6;
+  }
+
+  /* Accessible visible focus rings across all interactive elements */
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+
+  /* Respect user motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto !important;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Custom hairline utility for subtle luxury architectural dividers */
+.hairline-gold {
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 90, 0.45), transparent);
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ManPher Beauty Salon + Barber",
+  "description": "Salón de belleza y barbería premium frente a Residenciales La Reserva. Agenda tu cita o pide tu Gift Card digital o física por WhatsApp al 5435-0613.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
