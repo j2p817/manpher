@@ -44,13 +44,15 @@ export const GOOGLE_MAPS_URL =
 export const WAZE_URL =
   'https://waze.com/ul?q=Residenciales%20La%20Reserva%20Guatemala&navigate=yes';
 
+const ASSET_BASE = import.meta.env.BASE_URL;
+
 export const IMAGES = {
-  hero: '/src/assets/images/hero_manpher_studio_1798763301194.jpg',
-  balayage: '/src/assets/images/gallery_beauty_balayage_1798763302276.jpg',
-  barberFade: '/src/assets/images/gallery_barber_fade_1798763302013.jpg',
-  barberTowel: '/src/assets/images/gallery_barber_towel_1798763303093.jpg',
-  beautyMakeup: '/src/assets/images/gallery_beauty_makeup_1798763304002.jpg',
-  giftCard: '/src/assets/images/gallery_giftcard_luxury_1798763304232.jpg',
+  hero: `${ASSET_BASE}src/assets/images/hero_manpher_studio_1798763301194.jpg`,
+  balayage: `${ASSET_BASE}src/assets/images/gallery_beauty_balayage_1798763302276.jpg`,
+  barberFade: `${ASSET_BASE}src/assets/images/gallery_barber_fade_1798763302013.jpg`,
+  barberTowel: `${ASSET_BASE}src/assets/images/gallery_barber_towel_1798763303093.jpg`,
+  beautyMakeup: `${ASSET_BASE}src/assets/images/gallery_beauty_makeup_1798763304002.jpg`,
+  giftCard: `${ASSET_BASE}src/assets/images/gallery_giftcard_luxury_1798763304232.jpg`,
 } as const;
 
 export const SERVICES: ServiceItem[] = [
